@@ -38,6 +38,7 @@ Die Demo ist die echte browserbasierte Uhr mit dem festen BBS-Stundenplan und de
 | Windows x64 | 2.10 | ZIP entpacken, `Unterrichtszeiten.exe` starten. MINI benötigt .NET 10 Desktop Runtime x64. |
 | macOS 13+ · Apple Silicon & Intel | 1.0.10 | ZIP entpacken, `Unterrichtszeit.app` nach Programme kopieren. |
 | Debian 12/13 · KDE & GNOME | 1.0.3 | `sudo apt install ./unterrichtszeit_1.0.3_all.deb` und im Appmenü starten. Auch auf Raspberry Pi 5 getestet. |
+| KDE-Kontrollleiste · Plasma 6 | 1.7 | [Widget installieren und einrichten](linux/plasma-widget/README.md) · Stunde, Pause und Restzeit direkt in der Leiste. |
 
 **[Alle Downloads →](https://github.com/mail896/bbs_unterrichtszeit_public/releases/latest)**
 

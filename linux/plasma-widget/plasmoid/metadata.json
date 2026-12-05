@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "de.bbs-einbeck.unterrichtszeit.panel",
+    "Name": "BBS Unterrichtszeit",
+    "Description": "Aktuelle Stunde, Pausen und verbleibende Zeit der BBS Einbeck",
+    "Icon": "view-calendar-day",
+    "Version": "1.7",
+    "License": "MIT",
+    "Category": "Date and Time",
+    "Authors": [
+      {
+        "Name": "Marc Schulz"
+      }
+    ]
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

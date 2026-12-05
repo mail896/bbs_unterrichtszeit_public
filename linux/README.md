@@ -10,3 +10,5 @@ unterrichtszeit
 Build: `./build-deb.sh`. Paketarchitektur `all`: Python-Code; die Paketverwaltung liefert die passenden Qt-Bibliotheken. Ersteinrichtung kann Internet benötigen. Danach funktioniert die Uhr offline. `dpkg -i` allein löst fehlende Abhängigkeiten nicht auf.
 
 Die Anheften-Funktion hängt vom Fenstermanager ab. Einstellungen werden lokal mit QSettings gespeichert. [Installation / English](../docs/INSTALLATION.en.md).
+
+Für KDE Plasma 6 gibt es ein separates [Unterrichtszeit-Widget für die Kontrollleiste](plasma-widget/README.md).

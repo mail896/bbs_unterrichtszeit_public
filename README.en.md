@@ -38,6 +38,7 @@ The demo runs the actual clock with the fixed BBS Einbeck timetable and Europe/B
 | Windows x64 | 2.10 | Extract ZIP and run `Unterrichtszeiten.exe`. MINI needs .NET 10 Desktop Runtime x64. |
 | macOS 13+ · Apple Silicon & Intel | 1.0.10 | Extract ZIP and move `Unterrichtszeit.app` into Applications. |
 | Debian 12/13 · KDE & GNOME | 1.0.3 | `sudo apt install ./unterrichtszeit_1.0.3_all.deb`; launch from the application menu. Also tested on Raspberry Pi 5. |
+| KDE panel · Plasma 6 | 1.7 | [Panel widget and setup guide (German)](linux/plasma-widget/README.md) · current lesson, break and countdown in the panel. |
 
 **[Download applications →](https://github.com/mail896/bbs_unterrichtszeit_public/releases/latest)**
 

@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0">
+  <kcfgfile name="" />
+  <group name="General">
+    <entry name="lesson" type="String">
+      <default>{nr}. Stunde</default>
+    </entry>
+    <entry name="pause" type="String">
+      <default>{nr}. Pause</default>
+    </entry>
+    <entry name="before" type="String">
+      <default>Guten Morgen</default>
+    </entry>
+    <entry name="after" type="String">
+      <default>Feierabend</default>
+    </entry>
+    <entry name="weekend" type="String">
+      <default>Wochenende</default>
+    </entry>
+    <entry name="holiday" type="String">
+      <default>{name}</default>
+    </entry>
+    <entry name="panelStatus" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="panelTime" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="panelSpan" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="detailTime" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="detailSpan" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="detailNext" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="detailCalendar" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="customColors" type="Bool"><default>true</default></entry>
+    <entry name="lessonColor" type="Color"><default>#2980b9</default></entry>
+    <entry name="pauseColor" type="Color"><default>#27ae60</default></entry>
+    <entry name="beforeColor" type="Color"><default>#d35400</default></entry>
+    <entry name="afterColor" type="Color"><default>#8e44ad</default></entry>
+    <entry name="offColor" type="Color"><default>#16a085</default></entry>
+    <entry name="customPanelFont" type="Bool"><default>false</default></entry>
+    <entry name="panelFont" type="Font"/>
+    <entry name="customDetailFont" type="Bool"><default>false</default></entry>
+    <entry name="detailFont" type="Font"/>
+    <entry name="panelSystemFamily" type="Bool"><default>false</default></entry>
+    <entry name="detailSystemFamily" type="Bool"><default>false</default></entry>
+  </group>
+</kcfg>
